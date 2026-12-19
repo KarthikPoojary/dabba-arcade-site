@@ -1,0 +1,12 @@
+body { font: 17px/1.55 system-ui, sans-serif; margin: 0; color: #121212; background: #F4EFE6; }
+main { max-width: 52rem; margin: 0 auto; padding: 2rem 1.2rem 4rem; }
+header h1 { font-size: 2.2rem; margin: 0 0 .3rem; }
+header p { margin: 0; color: #555; }
+a { color: #121212; }
+.game { display: grid; grid-template-columns: 96px 1fr; gap: 1rem; align-items: center; padding: 1.2rem 0; border-top: 1px solid #d8d2c6; }
+.game img { width: 96px; height: 96px; border-radius: 22px; }
+.game h2 { margin: 0 0 .2rem; font-size: 1.3rem; }
+.soon { color: #888; font-style: italic; }
+.btn { display: inline-block; margin-top: .4rem; padding: .45rem .9rem; border-radius: 999px; background: #121212; color: #F4EFE6; text-decoration: none; font-weight: 600; }
+.hero { width: 100%; border-radius: 12px; margin: 1rem 0; }
+footer { margin-top: 3rem; font-size: .9rem; color: #666; }
